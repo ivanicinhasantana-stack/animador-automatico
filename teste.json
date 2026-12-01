@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-01T01:47:17",
+ "quando": "2026-12-01T02:10:47",
  "google": "ok",
  "cloudflare": "ok",
- "instagram": "faltando"
+ "instagram": "erro: HTTP 400: Access token does not contain a valid app ID"
 }
