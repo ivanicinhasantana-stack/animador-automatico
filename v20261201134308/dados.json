@@ -1,0 +1,11 @@
+{
+ "id": "v20261201134308",
+ "tema": "Prompt:\n\"Atue como um produtor e repórter de telejornalismo. Crie um roteiro completo de reportagem (formato VT com cabeça de apresentação, off do repórter e espaço para sonoras/entrevistas) sobre um acidente fatal em Luís Eduardo Magalhães (BA).\n​Contexto do ocorrido: Um estudante de 16 anos seguia de bicicleta em alta velocidade para a escola quando não notou a manobra de um ônibus que fazia uma curva à direita. O adolescente foi atropelado, ficou preso debaixo do veículo e morreu no local.\n​Estrutura do roteiro:\n​1. Cabeça (Texto do Apresentador no estúdio): Chamada séria e direta introduzindo a tragédia no trânsito da cidade.\n​2. OFF (Narração do Repórter sobre imagens): Explicação detalhada da dinâmica do acidente, alertando sobre pontos cegos de veículos pesados e a rotina escolar no horário.\n​3. Marcações de Passagem e Sonora: Indique onde entram entrevistas com testemunhas, autoridades de trânsito (SUTRANS) ou Polícia Militar.\n​4. Nota Pé (Encerramento do Apresentador): Informações sobre a perícia (DPT), remoção do corpo para o IML e situação do motorista do ônibus (ex: prestou socorro, fez teste do bafômetro).\n​Use linguagem clara, falada, empática e estritamente jornalística, respeitando a dor dos familiares.\"",
+ "estilo": "drama",
+ "titulo": "",
+ "legenda": "",
+ "falas": [],
+ "criado": "2026-12-01T13:48:34",
+ "status": "erro",
+ "erro": "historia: A cota grátis da IA do Google acabou por hoje nessa chave. Tente de novo mais tarde (ela renova todo dia) ou crie outra chave no Google AI Studio."
+}
